@@ -4,9 +4,10 @@ Foreinsic on 141 old floppydisk
 
 # Inventory
 
-- Floppy disk sorting  
-  - a - size (HD 1.44Mo x 85 pces - DD 740Ko x 56 pces) http://www.floppydisk.com/
-  - b - manufacturer 
+## - Floppy disk sorting  
+  ### size
+ (HD 1.44Mo x 85 pces - DD 740Ko x 56 pces) http://www.floppydisk.com/
+  ### manufacturer 
       i-    none x 27
       ii-   Sony x 14
       iii-  Maxell x 5
@@ -19,20 +20,19 @@ Foreinsic on 141 old floppydisk
       x-    MEMOREX 2SHD x 2
       xi-   FNAC x 5
       xii-  FUJIFILM x 5
-  c- 
+  ### Information we'd like to find
+  i- date (year) of production
+  ii- date of the last writting acces
+  iii- Format used
+     FAT12
+     FAT16
+     FAT32
+  iv- OS used
+  v- type of directly acessible content
+  vi- type of hidden content
 
-- Information we'd like to find
-  a- date (year) of production
-  b- date of the last writting acces
-  c- Format used
-     i- FAT12
-     ii- FAT16
-     iii- FAT32
-  d- OS used
-  e- type of directly acessible content
-  f- type of hidden content
-
-- Forensic software/tools
+#The way we'll work 
+## Forensic software/tools
   a- generalist
   b- specific (if exists)
 
