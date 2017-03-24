@@ -1,8 +1,8 @@
 # 0 - Prequisites
-sudo apt-get install sleuthkit
-sudo apt-get install dc3dd
-sudo apt-get install ewf-tools
-sudo apt-get install mksquashfs
+sudo apt-get install sleuthkit <BR>
+sudo apt-get install dc3dd <BR>
+sudo apt-get install ewf-tools <BR>
+sudo apt-get install mksquashfs <BR>
 
 # 1 - Data acquisition
 
@@ -20,4 +20,4 @@ sudo umount /media/floppy0 <BR>
 
 ./open.sh numberfloppy
 
-#2 - Data analysis
+# 2 - Data analysis
