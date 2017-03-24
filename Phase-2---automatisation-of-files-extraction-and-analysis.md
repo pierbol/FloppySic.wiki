@@ -32,10 +32,10 @@ sudo mount /media/floppy0  <BR>
 sudo mkdir ~/forensic/floppy$1 <BR>
 sudo mkdir ~/forensic/floppy$1/logs <BR>
 #Make Md5 <BR>
-sudo md5sum /dev/fd0 > ~/forensic/floppy$1/logs/md5floppy$1.txt <BR>
+sudo md5sum /dev/fd0 > ~ /forensic/floppy$1/logs/md5floppy$1.txt <BR>
  <BR> <BR>
 #List files content <BR>
-ls -lisa /media/floppy0 > ~/forensic/floppy$1/logs/lslisafloppy$1.txt <BR>
+ls -lisa /media/floppy0 > ~ /forensic/floppy$1/logs/lslisafloppy$1.txt <BR>
 ls /media/floppy0 > ~/forensic/floppy$1/logs/lsfloppy$1.txt <BR> <BR>
 #Make image file <BR>
 sudo dc3dd if=/dev/fd0 of=~/forensic/floppy$1/forensic$1.iso log=~/forensic/floppy$1/logs/logsforensic$1Iso.log.txt  <BR> <BR>
