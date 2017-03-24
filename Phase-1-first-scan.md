@@ -1,16 +1,3 @@
-Skip to content
-Features Explore Pricing
-This repository
-Search
-Sign in or Sign up
- Watch 1  Star 0  Fork 1 pierbol/FloppySic
- Code  Issues 0  Pull requests 0  Projects 0  Pulse  Graphs
-Branch: master Find file Copy pathFloppySic/Results Phase 1.html
-f4b08ca  2 minutes ago
-@pierbol pierbol Add files via upload
-1 contributor
-RawBlameHistory     
-1720 lines (1719 sloc)  65.6 KB
 <!DOCTYPE html>
 <html>
 	<head>
@@ -18,9 +5,7 @@ RawBlameHistory
 			<title>Excel To HTML using codebeautify.org</title>
 		</head>
 		<body>
-			<b>
-				<u>Sheet Name</u> :- D7
-			</b>
+			
 			<hr>
 				<table cellspacing=0 border=1>
 					<tr>
