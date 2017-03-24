@@ -1,3 +1,20 @@
+In the second phase of this forensic, we'd like to automatize the differents actions we decided to do.
+Here are the actions :
+* floppy mounting
+* directories creation
+* md5 of the floppy and store in the dedicated logs folder
+* floppy listing and results storing in the dedicated logs folder
+* floppy iso image
+* image compress in read only mode
+* iso files content listing
+* fls files listing
+* E01 file creation + md5 generation
+* E01 files content listing
+* CVS format conversion for timeline use
+* new file,creation with the 2 md5 for comparison.
+* floppy unmouinting
+
+
 # 0 - Prequisites
 sudo apt-get install sleuthkit <BR>
 sudo apt-get install dc3dd <BR>
