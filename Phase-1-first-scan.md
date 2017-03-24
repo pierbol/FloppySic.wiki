@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-			<title>Excel To HTML using codebeautify.org</title>
-		</head>
-		<body>
-			
+
 			<hr>
 				<table cellspacing=0 border=1>
 					<tr>
