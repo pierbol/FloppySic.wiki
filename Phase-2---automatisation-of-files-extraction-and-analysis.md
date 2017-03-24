@@ -29,22 +29,22 @@ Forensic in progress.... <BR> <BR>
 #Mount floppy disk <BR>
 sudo mount /media/floppy0  <BR>
 #Create directories <BR>
-sudo mkdir ~/forensic/floppy$1 <BR>
-sudo mkdir ~/forensic/floppy$1/logs <BR>
+sudo mkdir /forensic/floppy$1 <BR>
+sudo mkdir /forensic/floppy$1/logs <BR>
 #Make Md5 <BR>
-sudo md5sum /dev/fd0 > ~ /forensic/floppy$1/logs/md5floppy$1.txt <BR>
+sudo md5sum /dev/fd0 > /forensic/floppy$1/logs/md5floppy$1.txt <BR>
  <BR> <BR>
 #List files content <BR>
-ls -lisa /media/floppy0 > ~ /forensic/floppy$1/logs/lslisafloppy$1.txt <BR>
-ls /media/floppy0 > ~/forensic/floppy$1/logs/lsfloppy$1.txt <BR> <BR>
+ls -lisa /media/floppy0 > /forensic/floppy$1/logs/lslisafloppy$1.txt <BR>
+ls /media/floppy0 > /forensic/floppy$1/logs/lsfloppy$1.txt <BR> <BR>
 #Make image file <BR>
-sudo dc3dd if=/dev/fd0 of=~/forensic/floppy$1/forensic$1.iso log=~/forensic/floppy$1/logs/logsforensic$1Iso.log.txt  <BR> <BR>
+sudo dc3dd if=/dev/fd0 of=/forensic/floppy$1/forensic$1.iso log=/forensic/floppy$1/logs/logsforensic$1Iso.log.txt  <BR> <BR>
 #Make read only file <BR>
-sudo mksquashfs ~/forensic/floppy$1/forensic$1.iso ~/forensic/floppy$1/floppy$1squashfs.gzip <BR> <BR>
+sudo mksquashfs /forensic/floppy$1/forensic$1.iso /forensic/floppy$1/floppy$1squashfs.gzip <BR> <BR>
 #List of iso files <BR> 
-file ~/forensic/floppy$1/forensic$1.iso > ~/forensic/floppy$1/logs/logfile$1.txt <BR> <BR>
+file /forensic/floppy$1/forensic$1.iso > /forensic/floppy$1/logs/logfile$1.txt <BR> <BR>
 #Log fls <BR>
-sudo fls ~/forensic/floppy$1/forensic$1.iso > ~/forensic/floppy$1/logs/logfls$1.txt <BR> <BR>
+sudo fls /forensic/floppy$1/forensic$1.iso > /forensic/floppy$1/logs/logfls$1.txt <BR> <BR>
 #Change directory <BR>
 cd floppy$1 <BR> <BR>
 #acquire file E01 <BR>
