@@ -62,4 +62,3 @@ cd .. <BR>
 #unmount floppy <BR>
 sudo umount /media/floppy0 <BR> <BR>
 
-# 2 - Data analysis <BR>
