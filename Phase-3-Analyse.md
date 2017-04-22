@@ -166,110 +166,110 @@ Forensic in progress...
 
 ## Listing of only undeleted files 
 **Ext     Occur**
-$$$	36
-~DE	24
-002	2
-003	2
-004	2
-005	2
-006	2
-007	2
-008	2
-009	2
-00A	2
-00B	2
-00C	2
-00D	2
-00E	2
-BAK	460
-BAT	16
-BGI	46
-BIN	6
-BMP	8
-C16	26
-C8	12
-CCC	4
-CFG	4
-CHN	4
-CHR	36
-CLG	10
-COM	33
-CPP	240
-CPS	2
-CSM	12
-DAT	36
-DAV	10
-DIZ	4
-DOC	66
-DRV	6
-DSK	4
-DSW	8
-DT1	4
-EGA	8
-EXE	126
-FOL	2
-FRK	2
-FUZ	12
-GIF	56
-GRP	6
-H  	188
-H  LP	2
-H  TM	64
-ICO	6
-IDE	28
-ILC	4
-ILD	4
-IMG	176
-IN	2
-INC	2
-INI	3
-INT	4
-IPX	42
-ITX	8
-JPG	80
-KLG	8
-LDB	4
-LIS	12
-LSM	2
-LST	18
-M	4
-MAK	2
-MBT	4
-MIS	2
-MRT	4
-MSG	8
-MVB	4
-NIV	24
-OBJ	8
-OBR	4
-OVL	2
-P	12
-PAS	517
-PC1	10
-PCJ	8
-PI	4
-PIF	4
-PRF	2
-PRG	64
-PRV	4
-PYR	16
-RYI	6
-S16	2
-SAV	6
-SCR	2
-SQL	4
-SYS	56
-TBL	10
-TMP	82
-TP	8
-TPH	2
-TPL	6
-TPU	80
-TTM	8
-TXT	172
-U	2
-UNT	2
-VXD	4
-XLS	60
-YYY	2
-ZIP	24
+* $$$	36
+* ~DE	24
+* 002	2
+* 003	2
+* 004	2
+* 005	2
+* 006	2
+* 007	2
+* 008	2
+* 009	2
+* 00A	2
+* 00B	2
+* 00C	2
+* 00D	2
+* 00E	2
+* BAK	460
+* BAT	16
+* BGI	46
+* BIN	6
+* BMP	8
+* C16	26
+* C8	12
+* CCC	4
+* CFG	4
+* CHN	4
+* CHR	36
+* CLG	10
+* COM	33
+* CPP	240
+* CPS	2
+* CSM	12
+* DAT	36
+* DAV	10
+* DIZ	4
+* DOC	66
+* DRV	6
+* DSK	4
+* DSW	8
+* DT1	4
+* EGA	8
+* EXE	126
+* FOL	2
+* FRK	2
+* FUZ	12
+* GIF	56
+* GRP	6
+* H  	188
+* H  LP	2
+* H  TM	64
+* ICO	6
+* IDE	28
+* ILC	4
+* ILD	4
+* IMG	176
+* IN	2
+* INC	2
+* INI	3
+* INT	4
+* IPX	42
+* ITX	8
+* JPG	80
+* KLG	8
+* LDB	4
+* LIS	12
+* LSM	2
+* LST	18
+* M	4
+* MAK	2
+* MBT	4
+* MIS	2
+* MRT	4
+* MSG	8
+* MVB	4
+* NIV	24
+* OBJ	8
+* OBR	4
+* OVL	2
+* P	12
+* PAS	517
+* PC1	10
+* PCJ	8
+* PI	4
+* PIF	4
+* PRF	2
+* PRG	64
+* PRV	4
+* PYR	16
+* RYI	6
+* S16	2
+* SAV	6
+* SCR	2
+* SQL	4
+* SYS	56
+* TBL	10
+* TMP	82
+* TP	8
+* TPH	2
+* TPL	6
+* TPU	80
+* TTM	8
+* TXT	172
+* U	2
+* UNT	2
+* VXD	4
+* XLS	60
+* YYY	2
+* ZIP	24
