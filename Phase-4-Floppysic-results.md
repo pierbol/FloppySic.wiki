@@ -1,4 +1,7 @@
 # Graphical representation of results
 ## Occurences per extension (original + undeleted)
-![](https://github.com/pierbol/FloppySic/blob/master/occurences%20per%20extension%20(all).png)To be continued...
+![](https://github.com/pierbol/FloppySic/blob/master/occurences%20per%20extension%20(all).png)
 ## Occurences per extension (undeleted only)
+![](https://github.com/pierbol/FloppySic/blob/d99a04e993adb3a5d99b3610c673737b2695ed1d/occurences%20per%20extension%20(undeleted%20only).png)
+
+**## _To be continued..._**
