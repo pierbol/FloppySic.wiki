@@ -2,166 +2,166 @@ Forensic in progress...
 # Listing of occurences by extension
 ## Listing of both types of files : available and undeleted
 **Ext     Occur**
-NULL	603
-$$$	44
-~BP	24
-~CP	132
-~DE	36
-~DF	104
-~H	76
-000	2
-001	14
-002	14
-003	14
-004	6
-005	2
-006	2
-007	2
-008	2
-009	2
-00A	2
-00B	2
-00C	2
-00D	2
-00E	2
-90	3
-AIR	4
-ARJ	2
-BAK	916
-BAT	144
-BGI	247
-BIN	80
-BKP	4
-BMP	30
-BPR	36
-C16	26
-C8	12
-CCC	4
-CFG	12
-CHN	8
-CHR	294
-CLE	4
-CLG	10
-CMP	20
-COM	667
-CPP	664
-CPS	18
-CSM	12
-CTL	4
-DAT	82
-DAV	14
-DEV	4
-DFM	124
-DIZ	8
-DOC	264
-DRV	6
-DRW	6
-DSK	30
-DSW	32
-DT	4
-DT1	6
-DTA	4
-EGA	8
-EX~	2
-EXE	602
-F0~	6
-FIC	4
-FLI	4
-FOL	2
-FRK	10
-FUZ	16
-FZZ	4
-GID	12
-GIF	56
-GRP	6
-H  	564
-H  LP	38
-H  PJ	8
-H  TM	64
-I0~	50
-ICO	266
-IDE	68
-ILC	4
-ILD	4
-IMG	657
-IN	2
-INC	6
-INF	4
-INI	3
-INT	4
-IPX	62
-ITX	118
-JPG	80
-KAL	20
-KLG	122
-LDB	4
-LIS	162
-LSM	32
-LST	150
-LTM	16
-M	4
-MAK	4
-MBT	28
-MEN	8
-MIS	2
-MNU	4
-MOT	4
-MRT	28
-MSG	140
-MVB	4
-NIV	35
-OBJ	156
-OBR	12
-OVL	4
-P	61
-P0~	4
-PAL	20
-PAS	2018
-PC1	10
-PCJ	8
-PI	4
-PIF	8
-PIX	10
-PRE	4
-PRF	2
-PRG	92
-PRV	4
-PRX	2
-PSM	4
-PYR	215
-RES	36
-RTF	8
-RYI	6
-S16	2
-SAV	6
-SCR	6
-SH~	10
-SQL	4
-SYS	341
-TAB	4
-TBL	10
-TDS	12
-TMP	90
-TP	34
-TPH	2
-TPL	64
-TPP	4
-TPU	1445
-TTL	2
-TTM	8
-TTR	4
-TXT	379
-U	34
-UNT	8
-UTI	4
-VAR	16
-VL~	2
-VM	10
-VXD	4
-WRI	37
-XLS	82
-YYY	2
-ZIP	28
+* NULL	603
+* $$$	44
+* ~BP	24
+* ~CP	132
+* ~DE	36
+* ~DF	104
+* ~H	76
+* 000	2
+* 001	14
+* 002	14
+* 003	14
+* 004	6
+* 005	2
+* 006	2
+* 007	2
+* 008	2
+* 009	2
+* 00A	2
+* 00B	2
+* 00C	2
+* 00D	2
+* 00E	2
+* 90	3
+* AIR	4
+* ARJ	2
+* BAK	916
+* BAT	144
+* BGI	247
+* BIN	80
+* BKP	4
+* BMP	30
+* BPR	36
+* C16	26
+* C8	12
+* CCC	4
+* CFG	12
+* CHN	8
+* CHR	294
+* CLE	4
+* CLG	10
+* CMP	20
+* COM	667
+* CPP	664
+* CPS	18
+* CSM	12
+* CTL	4
+* DAT	82
+* DAV	14
+* DEV	4
+* DFM	124
+* DIZ	8
+* DOC	264
+* DRV	6
+* DRW	6
+* DSK	30
+* DSW	32
+* DT	4
+* DT1	6
+* DTA	4
+* EGA	8
+* EX~	2
+* EXE	602
+* F0~	6
+* FIC	4
+* FLI	4
+* FOL	2
+* FRK	10
+* FUZ	16
+* FZZ	4
+* GID	12
+* GIF	56
+* GRP	6
+* H  	564
+* H  LP	38
+* H  PJ	8
+* H  TM	64
+* I0~	50
+* ICO	266
+* IDE	68
+* ILC	4
+* ILD	4
+* IMG	657
+* IN	2
+* INC	6
+* INF	4
+* INI	3
+* INT	4
+* IPX	62
+* ITX	118
+* JPG	80
+* KAL	20
+* KLG	122
+* LDB	4
+* LIS	162
+* LSM	32
+* LST	150
+* LTM	16
+* M	4
+* MAK	4
+* MBT	28
+* MEN	8
+* MIS	2
+* MNU	4
+* MOT	4
+* MRT	28
+* MSG	140
+* MVB	4
+* NIV	35
+* OBJ	156
+* OBR	12
+* OVL	4
+* P	61
+* P0~	4
+* PAL	20
+* PAS	2018
+* PC1	10
+* PCJ	8
+* PI	4
+* PIF	8
+* PIX	10
+* PRE	4
+* PRF	2
+* PRG	92
+* PRV	4
+* PRX	2
+* PSM	4
+* PYR	215
+* RES	36
+* RTF	8
+* RYI	6
+* S16	2
+* SAV	6
+* SCR	6
+* SH~	10
+* SQL	4
+* SYS	341
+* TAB	4
+* TBL	10
+* TDS	12
+* TMP	90
+* TP	34
+* TPH	2
+* TPL	64
+* TPP	4
+* TPU	1445
+* TTL	2
+* TTM	8
+* TTR	4
+* TXT	379
+* U	34
+* UNT	8
+* UTI	4
+* VAR	16
+* VL~	2
+* VM	10
+* VXD	4
+* WRI	37
+* XLS	82
+* YYY	2
+* ZIP	28
 
 
 ## Listing of only undeleted files 
