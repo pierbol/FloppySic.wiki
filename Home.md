@@ -21,8 +21,8 @@ Foreinsic on 141 old floppydisk
       xi-   FNAC x 5
       xii-  FUJIFILM x 5
   ### Information we'd like to find
-  i- date (year) of production
-  ii- date of the last writting acces
+      i- date (year) of production
+      ii- date of the last writting acces
   iii- Format used
      FAT12
      FAT16
