@@ -23,18 +23,18 @@ Foreinsic on 141 old floppydisk
   ### Information we'd like to find
       i- date (year) of production
       ii- date of the last writting acces
-  iii- Format used
-     FAT12
-     FAT16
-     FAT32
-  iv- OS used
-  v- type of directly acessible content
-  vi- type of hidden content
+      iii- Format used
+           FAT12
+           FAT16
+           FAT32
+      iv- OS used
+      v- type of directly acessible content
+      vi- type of hidden content
 
 #The way we'll work 
 ## Forensic software/tools
-  a- generalist
-  b- specific (if exists)
+      a- generalist
+      b- specific (if exists)
 
 - Search of previous similar forensic
 
